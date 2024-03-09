@@ -1,1 +1,1 @@
-Welcome to the Thor_GUI wiki!
+Welcome to Thor GUI's wiki!
